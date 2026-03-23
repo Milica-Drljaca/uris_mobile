@@ -1,0 +1,22 @@
+# Todo App - DevOps Radionica
+
+## Opis projekta
+Mobilna/web aplikacija za upravljanje zadacima (To Do App).
+Projekat razvijen u okviru DevOps radionice na FON-u, 2026.
+
+## Funkcionalnosti
+- Prikaz liste zadataka
+- Dodavanje novog zadatka
+- Oznacavanje zadatka kao zavrsenog
+- Brisanje zadatka
+
+## Tim
+- Clan 1
+- Clan 2
+
+## Tehnologije
+- Frontend: React Native / React
+- Backend: Node.js
+- Baza podataka: SQLite / Firebase
+- Upravljanje projektom: Jira
+- Verzionisanje koda: GitHub
